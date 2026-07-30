@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final assignment</title>
+</head>
+<style>
+  * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+        body {
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .result {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 12px;
+            width: 95%;
+            max-width: 850px;
+            margin: 0 auto;
+            background-color: #111;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #222;
+        }
+        .name-div, #rollno-div, #eng-div, #urdu-div, #math-div, #Science-div, #total-div {
+            width: 100%;
+            max-width: 400px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        input {
+            background-color: #222;
+            border: 1px solid #444;
+            padding: 8px;
+            border-radius: 4px;
+            width: 60%;
+        }
+        input:focus {
+            outline: none;
+            border-color: #666;
+        }
+        #Submit-div button {
+            background-color: white;
+            color: black;
+            border: none;
+            padding: 10px 30px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        #Submit-div button:active {
+            transform: scale(0.98);
+        }
+        #table {
+            width: 100%;
+            margin-top: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #1a1a1a;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 12px 10px;
+            text-align: center;
+            font-size: 14px;
+        }
+        th {
+            background-color: #252525;
+        }
+        #Submit-div button, #Delete-div button {
+    background-color: black;
+    color: white;
+    border: 1px solid #444;
+    padding: 10px 30px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+#Delete-div button{
+    background-color: rgb(93, 0, 0);
+}
+</style>
+<body>
+<div class="result">
+    <div class="name-div">
+        <label for="">Name :</label>
+        <input type="text">
+
+    </div>
+    <div id="rollno-div">
+        <label for="">Roll no :</label>
+        <input type="text">
+    </div>
+      <div id="eng-div">
+        <label for="">English marks :</label>
+        <input type="text">
+    </div>
+      <div id="urdu-div">
+        <label for="">Urdu marks :</label>
+        <input type="text">
+    </div>
+      <div id="math-div">
+        <label for="">Math marks :</label>
+        <input type="text">
+    </div>
+      <div id="Science-div">
+        <label for="">Science marks :</label>
+        <input type="text">
+    </div>
+      <div id="total-div">
+        <label for="">Total marks :</label>
+        <input type="text">
+    </div>
+     <div id="Submit-div">
+        <button>Submit</button>
+     </div>
+          <div id="Delete-div">
+        <button>Delete Table</button>
+     </div>
+     <div id="table">
+
+     </div>
+     <script src="./script.js"></script>
+</div>
+</body>
+</html>
